@@ -1,1 +1,3 @@
-"# advent_2025" 
+# advent_2025
+
+Advent of Code 2025
